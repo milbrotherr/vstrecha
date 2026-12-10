@@ -77,3 +77,48 @@
   const iso = today.getFullYear() + '-' + pad(today.getMonth() + 1) + '-' + pad(today.getDate());
   document.querySelectorAll('[data-until]').forEach(el => { if (el.dataset.until && el.dataset.until < iso) el.style.display = "none"; });
 })();
+// Формы заявок («Студенческие инициативы» и «Предложить тему» в журнале)
+(() => {
+  const CONTACT_EMAIL = ''; // Указать почту приёма заявок, когда будет готова
+  document.querySelectorAll('[data-pick-role]').forEach(link => {
+    link.addEventListener('click', () => {
+      const val = link.dataset.pickRole;
+      const radio = document.querySelector('input[name="Направление"][value="' + val + '"]');
+      if (radio) radio.checked = true;
+    });
+  });
+  document.querySelectorAll('form[data-vstrecha-form]').forEach(form => {
+    const status = form.querySelector('.v-form-status');
+    const btn = form.querySelector('button[type="submit"]');
+    const email = (form.dataset.email || CONTACT_EMAIL || '').trim();
+    if (email) form.action = 'https://formsubmit.co/' + encodeURIComponent(email);
+    form.addEventListener('submit', async e => {
+      e.preventDefault();
+      if (!status) return;
+      status.className = 'v-form-status is-visible';
+      if (!email) {
+        status.classList.add('is-err');
+        status.innerHTML = 'Почта для приёма заявок сейчас подключается. Пока напишите нам в <a href="https://t.me/mda_vstrecha" target="_blank" rel="noopener">Telegram</a> или <a href="https://vk.com/mda_vstrecha" target="_blank" rel="noopener">ВКонтакте</a> — мы обязательно ответим.';
+        return;
+      }
+      if (btn) btn.disabled = true;
+      status.textContent = 'Отправляем заявку…';
+      try {
+        const res = await fetch('https://formsubmit.co/ajax/' + encodeURIComponent(email), {
+          method: 'POST',
+          headers: { Accept: 'application/json' },
+          body: new FormData(form),
+        });
+        if (!res.ok) throw new Error('send');
+        form.reset();
+        status.classList.add('is-ok');
+        status.textContent = 'Спасибо! Заявка отправлена на почту команды «Встречи». Мы скоро свяжемся с вами.';
+      } catch (_) {
+        status.classList.add('is-err');
+        status.innerHTML = 'Не удалось отправить автоматически. Напишите нам напрямую на <a href="mailto:' + email + '">' + email + '</a> или в <a href="https://t.me/mda_vstrecha" target="_blank" rel="noopener">Telegram</a>.';
+      } finally {
+        if (btn) btn.disabled = false;
+      }
+    });
+  });
+})();

@@ -9,6 +9,7 @@
 .news-card{min-width:0;border:2px solid var(--ink);display:flex;flex-direction:column;--news-accent:var(--red)}
 .news-card--forum{--news-accent:var(--blue)}
 .news-card--chteniya{--news-accent:var(--green)}
+.news-card--dvizhenie{--news-accent:var(--gold)}
 .news-cover{display:block;background:var(--ink);overflow:hidden;border-bottom:2px solid var(--ink)}
 .news-cover img{width:100%;aspect-ratio:3/2;object-fit:cover;display:block;transition:transform .3s}
 .news-cover:hover img{transform:scale(1.03)}

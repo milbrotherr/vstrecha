@@ -1,6 +1,6 @@
 /* Общие элементы проекта. Меню и контент работают без JavaScript. */
 @font-face{font-family:Anticva;src:url('../font/Anticva-Regular.otf') format('opentype');font-weight:400;font-display:swap}
-:root{--paper:#F5F1E8;--ink:#17130E;--red:#F23B13;--green:#05A56A;--blue:#0561D9;--burgundy:#8C034E;--line:#CFC6B5}
+:root{--paper:#F5F1E8;--ink:#17130E;--red:#F23B13;--green:#05A56A;--blue:#0561D9;--burgundy:#8C034E;--gold:#A66E1B;--teal:#0E6F73;--line:#CFC6B5}
 html{scroll-padding-top:24px}body{font-synthesis:none}button,input,select{font:inherit}button,a{-webkit-tap-highlight-color:transparent}button{cursor:pointer}img{max-width:100%}[hidden]{display:none!important}a,button,summary{touch-action:manipulation}a:focus-visible,button:focus-visible,summary:focus-visible,select:focus-visible{outline:3px solid var(--blue);outline-offset:4px}
 .icon-arrow{display:inline-block;width:1em;height:1em;flex-shrink:0;vertical-align:-.12em;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
 .skip-link{position:fixed;top:10px;left:12px;z-index:1100;padding:12px 20px;background:var(--ink);color:var(--paper);transform:translateY(-160%)}.skip-link:focus{transform:none}
@@ -27,4 +27,78 @@ html{scroll-padding-top:24px}body{font-synthesis:none}button,input,select{font:i
 .menu-context{display:none}.dir .arr .icon-arrow{width:1em;height:1em}
 
 .visually-hidden{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important;border:0!important}
-:root{--red-text:#B72B0C;--green-text:#00734A}.news-card--festival{--news-text-accent:var(--red-text)}.news-card--forum{--news-text-accent:var(--blue)}.news-card--chteniya{--news-text-accent:var(--green-text)}.news-card-topic,.news-card-actions a:first-child{color:var(--news-text-accent)}.journal .tag:not(.tag--dark){color:var(--red-text)}.journal nav.rubrics a.hot{color:var(--red-text)}.story-meta{color:var(--ink)!important}.story-header .story-meta time{color:var(--ink)}.news-page .news-heading.visually-hidden{margin:0!important}.next-event a:focus-visible,.site-footer a:focus-visible{outline-color:var(--paper)}
+:root{--red-text:#B72B0C;--green-text:#00734A;--gold-text:#87570F}.news-card--festival{--news-text-accent:var(--red-text)}.news-card--forum{--news-text-accent:var(--blue)}.news-card--chteniya{--news-text-accent:var(--green-text)}.news-card--dvizhenie{--news-text-accent:var(--gold-text)}.news-card-topic,.news-card-actions a:first-child{color:var(--news-text-accent)}.journal .tag:not(.tag--dark){color:var(--red-text)}.journal nav.rubrics a.hot{color:var(--red-text)}.story-meta{color:var(--ink)!important}.story-header .story-meta time{color:var(--ink)}.news-page .news-heading.visually-hidden{margin:0!important}.next-event a:focus-visible,.site-footer a:focus-visible{outline-color:var(--paper)}
+
+/* ---------- общие формы (инициативы и журнал) ---------- */
+.v-form-section{padding:7vh 40px;border-top:2px solid var(--ink);border-bottom:2px solid var(--ink);background:var(--paper)}
+.v-form-wrap{max-width:880px;margin:0 auto}
+.v-form-head{margin-bottom:32px}
+.v-form-head .eyebrow{font-size:13px;font-weight:400;letter-spacing:.18em;text-transform:uppercase;color:var(--accent,var(--red));margin-bottom:12px}
+.v-form-head h2{font-family:Anticva,serif;font-weight:400;font-size:clamp(28px,4.2vw,54px);line-height:1.05}
+.v-form-head p{margin-top:14px;font-size:18px;line-height:1.6;max-width:60ch;opacity:.85}
+.v-form{display:grid;gap:22px}
+.v-form-row{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.v-field{display:flex;flex-direction:column;gap:8px}
+.v-field label{font-size:13px;font-weight:400;letter-spacing:.14em;text-transform:uppercase;color:var(--ink)}
+.v-field input,.v-field textarea,.v-field select{width:100%;padding:14px 16px;border:2px solid var(--ink);background:var(--paper);color:var(--ink);font-family:'Spectral',serif;font-size:17px;line-height:1.45;border-radius:0;-webkit-appearance:none;appearance:none}
+.v-field textarea{min-height:130px;resize:vertical}
+.v-field input:focus,.v-field textarea:focus,.v-field select:focus{outline:3px solid var(--accent,var(--blue));outline-offset:2px}
+.v-chips{display:flex;flex-wrap:wrap;gap:10px}
+.v-chip{position:relative}
+.v-chip input{position:absolute;opacity:0;pointer-events:none}
+.v-chip span{display:inline-block;padding:10px 18px;border:2px solid var(--ink);border-radius:99px;font-size:15px;cursor:pointer;transition:background .2s,color .2s,border-color .2s}
+.v-chip input:checked+span{background:var(--accent,var(--red));border-color:var(--accent,var(--red));color:var(--paper)}
+.v-chip input:focus-visible+span{outline:3px solid var(--blue);outline-offset:3px}
+.v-form-actions{display:flex;flex-wrap:wrap;align-items:center;gap:16px;margin-top:6px}
+.v-submit{padding:15px 32px;border:2px solid var(--ink);border-radius:99px;background:var(--ink);color:var(--paper);font-family:'Spectral',serif;font-size:14px;font-weight:400;letter-spacing:.16em;text-transform:uppercase;transition:background .2s,border-color .2s}
+.v-submit:hover{background:var(--accent,var(--red));border-color:var(--accent,var(--red))}
+.v-form-note{font-size:14px;line-height:1.55;opacity:.75;max-width:56ch}
+.v-form-note a{text-decoration:underline;text-underline-offset:3px}
+.v-form-status{padding:14px 18px;border:2px solid var(--ink);font-size:16px;line-height:1.5;display:none}
+.v-form-status.is-visible{display:block}
+.v-form-status.is-ok{border-color:var(--green);color:var(--green-text)}
+.v-form-status.is-err{border-color:var(--red);color:var(--red-text)}
+
+/* карточки ролей/направлений на iniciativy.html и инфоблоки chteniya.html */
+.role-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-top:2px solid var(--ink);border-bottom:2px solid var(--ink)}
+.role-card{padding:44px 40px;border-right:2px solid var(--ink);border-bottom:2px solid var(--ink);display:flex;flex-direction:column;gap:14px}
+.role-card:nth-child(2n){border-right:none}
+.role-card:nth-last-child(-n+2){border-bottom:none}
+.role-card .role-num{font-family:Anticva,serif;font-size:28px;color:var(--accent,var(--red));line-height:1}
+.role-card h3{font-family:Anticva,serif;font-weight:400;font-size:clamp(24px,2.4vw,34px);line-height:1.1}
+.role-card p{font-size:17px;line-height:1.6;opacity:.85;max-width:48ch}
+.role-card .role-tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.role-card .role-tags span{font-size:12px;letter-spacing:.1em;text-transform:uppercase;border:1px solid var(--ink);border-radius:99px;padding:4px 12px}
+.role-card .role-cta{margin-top:auto;padding-top:12px;font-size:14px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent,var(--red));text-decoration:underline;text-underline-offset:4px;align-self:flex-start}
+
+.info-box{padding:6vh 40px;border-bottom:2px solid var(--ink)}
+.info-box h2{font-family:Anticva,serif;font-weight:400;font-size:clamp(28px,4vw,52px);line-height:1.05;margin-bottom:28px}
+.info-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.info-card{border:2px solid var(--ink);padding:26px;display:flex;flex-direction:column;gap:10px}
+.info-card h3{font-family:Anticva,serif;font-weight:400;font-size:22px;line-height:1.15;color:var(--accent,var(--green))}
+.info-card p,.info-card li{font-size:16px;line-height:1.55}
+.info-card ul{margin:4px 0 0 18px}
+
+/* журнал: обновлённая главная без статей */
+.journal-section{border-bottom:1px solid var(--ink);padding:64px 0}
+.journal-about-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:48px;align-items:start}
+.journal-about-grid h2{font-family:Anticva,serif;font-weight:400;font-size:clamp(28px,3.8vw,48px);line-height:1.08;margin-bottom:22px}
+.journal-about-grid p{font-size:19px;line-height:1.7;margin-bottom:16px;color:var(--ink)}
+.journal-aside{border:1px solid var(--ink);padding:28px;background:var(--paper-dark,#EDE7D8)}
+.journal-aside h3{font-family:Anticva,serif;font-weight:400;font-size:22px;margin-bottom:14px}
+.journal-aside p{font-size:16px;line-height:1.6;margin-bottom:18px}
+.journal-archive-years{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.journal-archive-years a{border:1px solid var(--ink);padding:8px 14px;font-size:14px;transition:background .2s,color .2s}
+.journal-archive-years a:hover{background:var(--ink);color:var(--paper)}
+.journal .v-form-section{border-top:0;border-bottom:1px solid var(--ink);padding:64px 32px}
+.journal .v-field input,.journal .v-field textarea,.journal .v-field select{border-width:1px}
+.journal .v-submit{border-width:1px;border-radius:0}
+
+@media(max-width:900px){
+  .v-form-section,.info-box{padding:5vh 20px}
+  .v-form-row,.role-grid,.info-cards,.journal-about-grid{grid-template-columns:1fr}
+  .role-card{border-right:none;border-bottom:2px solid var(--ink);padding:32px 20px}
+  .role-card:last-child{border-bottom:none}
+  .role-card:nth-last-child(-n+2){border-bottom:2px solid var(--ink)}
+  .role-card:last-child{border-bottom:none}
+}
