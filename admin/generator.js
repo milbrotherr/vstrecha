@@ -16,7 +16,7 @@ export const DEFAULT_SETTINGS = {
     { id: 'festival', name: 'Фестиваль', page: 'festival.html', color: 'red', events: true, card: 'Фестиваль' },
     { id: 'chteniya', name: 'Чтения', page: 'chteniya.html', color: 'green', events: true, card: 'Чтения' },
     { id: 'journal', name: 'Журнал', page: 'zhurnal.html', color: 'burgundy', events: false, card: 'Журнал' },
-    { id: 'dvizhenie', name: 'Движение', page: 'dvizhenie.html', color: 'ink', events: false, card: 'Движение' },
+    { id: 'dvizhenie', name: 'Движение', page: 'dvizhenie.html', color: 'gold', events: false, card: 'Движение' },
     { id: 'iniciativy', name: 'Инициативы', page: 'iniciativy.html', color: 'ink', events: false, card: 'Инициативы' },
     { id: 'general', name: 'Общее', page: 'novosti.html', color: 'red', events: false, card: 'Новости' },
   ],

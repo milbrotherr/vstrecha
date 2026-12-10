@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Студенческий крестный поход — Встреча</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,500;0,600;1,400&amp;display=swap" rel="stylesheet">
+<style>
+  @font-face{font-family:'Anticva';src:url('font/Anticva-Regular.otf') format('opentype');font-display:swap}
+  :root{--cream:#F5F1E8;--paper:#F5F1E8;--ink:#17130E;--red:#F23B13;--green:#05A56A;--blue:#0561D9;--burgundy:#8C034E;--forest:#2D6A4F;--accent:var(--forest)}
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{background:var(--cream);color:var(--ink);font-family:'Spectral',serif;font-weight:300;-webkit-font-smoothing:antialiased}
+  a{color:inherit;text-decoration:none}
+  img{max-width:100%;display:block}
+  .head{padding:8vh 40px 5vh;border-bottom:2px solid var(--ink)}
+  .eyebrow{font-size:13px;font-weight:400;letter-spacing:.2em;text-transform:uppercase;color:var(--accent);margin-bottom:24px}
+  .head h1{font-family:'Anticva',serif;font-weight:400;font-size:clamp(42px,8.2vw,126px);line-height:.92;letter-spacing:-.01em}
+  .head h1 em{font-style:normal;color:var(--accent)}
+  .head .lead{margin-top:4vh;max-width:56ch;font-size:clamp(18px,1.7vw,22px);line-height:1.55}
+  .facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:5vh}
+  .fact{border:2px solid var(--ink);border-radius:14px;padding:20px}
+  .fact b{display:block;font-family:'Anticva',serif;font-weight:400;font-size:26px;line-height:1.1}
+  .fact span{display:block;margin-top:10px;font-size:12px;font-weight:400;letter-spacing:.16em;text-transform:uppercase;opacity:.65}
+  .about-ev{padding:7vh 40px;border-bottom:2px solid var(--ink)}
+  .about-ev>div{max-width:76ch}
+  .about-ev h2{font-family:'Anticva',serif;font-weight:400;font-size:clamp(30px,4.2vw,58px);line-height:1;margin-bottom:3vh}
+  .about-ev p{font-size:18px;line-height:1.65;max-width:70ch}
+  .about-ev p + p{margin-top:18px}
+  .sec-head{padding:6vh 40px 3vh;display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:10px}
+  .sec-head h2{font-family:'Anticva',serif;font-weight:400;font-size:clamp(32px,4.6vw,64px)}
+  .row{display:grid;grid-template-columns:110px 1fr auto;gap:3vw;align-items:center;padding:4vh 40px;border-top:2px solid var(--ink);transition:background .3s,color .3s}
+  .row:last-of-type{border-bottom:2px solid var(--ink)}
+  .row:hover{background:var(--accent);color:var(--paper)}
+  .row .num{font-family:'Anticva',serif;font-size:30px;opacity:.5}
+  .row:hover .num,.row:hover .m{opacity:1}
+  .row .t{font-family:'Anticva',serif;font-weight:400;font-size:clamp(22px,3vw,44px);line-height:1}
+  .row .m{font-size:14px;font-weight:400;letter-spacing:.12em;text-transform:uppercase;text-align:right;opacity:.65;max-width:34ch}
+  .cta{background:var(--ink);color:var(--paper);text-align:center;padding:9vh 40px}
+  .cta h2{font-family:'Anticva',serif;font-weight:400;font-size:clamp(30px,4.4vw,58px);line-height:1}
+  .cta p{margin:20px auto 0;max-width:56ch;font-size:18px;line-height:1.6;opacity:.85}
+  .cta a{display:inline-block;margin-top:30px;background:var(--accent);color:var(--paper);padding:15px 28px;border-radius:99px;font-size:13px;font-weight:400;letter-spacing:.16em;text-transform:uppercase}
+  html,body{overflow-x:hidden;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+  h1,h2,h3,.t,.fact b{overflow-wrap:anywhere}
+  .row>*,.fact,.sec-head>*{min-width:0}
+  @media(max-width:900px){
+    .head{padding:6vh 20px 5vh}
+    .facts{grid-template-columns:1fr}
+    .about-ev{padding:6vh 20px}
+    .sec-head{padding-left:20px;padding-right:20px}
+    .row{grid-template-columns:60px 1fr;padding:3.4vh 20px}
+    .row .m{display:none}
+    .cta{padding-left:20px;padding-right:20px}
+  }
+  @media(max-width:700px){
+    .head{padding-top:9vh}
+    .head h1{font-size:clamp(28px,9vw,120px);line-height:.95}
+    .head .lead{font-size:17px}
+    .row{grid-template-columns:44px 1fr;gap:14px}
+    .row .num{font-size:22px}
+    .row .t{font-size:clamp(19px,5.6vw,40px)}
+  }
+</style>
+<link rel="stylesheet" href="assets/news.css?v=20261210-5">
+<link rel="stylesheet" href="assets/site.css?v=20261210-5">
+<meta name="description" content="Студенческий крестный поход — многодневное пешее паломничество студентов из Москвы в Троице-Сергиеву Лавру: 70–80 км, молитва, цифровой детокс и живое общение.">
+<meta property="og:title" content="Студенческий крестный поход — Встреча">
+<meta property="og:description" content="Многодневное пешее паломничество студентов из Москвы в Троице-Сергиеву Лавру: 70–80 км, молитва, цифровой детокс и живое общение.">
+<meta property="og:image" content="https://vstrecha.mpda.ru/assets/pohod/11.jpg">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://vstrecha.mpda.ru/pohod.html">
+<meta property="og:locale" content="ru_RU">
+<link rel="canonical" href="https://vstrecha.mpda.ru/pohod.html">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute">
+  <defs>
+    <g id="vmark">
+      <path style="fill:var(--logo,#F23B13)" d="M304.283 253.697C290.923 244.848 223.435 222.727 223.435 222.727L230.785 587H314.573V269.92C314.573 269.92 314.573 260.512 304.283 253.697Z"></path>
+      <path style="fill:var(--logo,#F23B13)" d="M0.000258187 587H89.6684C89.6684 587 98.488 163.735 99.958 84.0962C102.898 61.974 119.561 49.4216 142.587 42.8018C155.28 39.1528 163.704 39.1528 176.396 42.8018C199.422 49.4216 216.086 64.9237 219.026 84.0962C220.495 131.289 223.435 222.727 223.435 222.727C223.435 222.727 254.471 207.879 270.474 193.231C291.881 173.636 310.163 159.31 310.163 119.491C310.163 80.31 296.934 64.9237 270.474 39.8522C232.255 10.3564 205.053 0.591673 158.757 0.0328829C110.834 -0.545531 76.9236 6.26377 42.6293 39.8522C14.5129 67.3902 1.46964 91.47 0.000258187 131.289C-0.000322734 277.294 0.000258187 587 0.000258187 587Z"></path>
+    </g>
+  </defs>
+</svg>
+
+<a class="skip-link" href="#main-content">К содержимому</a>
+<nav class="site-nav" aria-label="Основное меню">
+  <a class="site-brand" href="index.html" aria-label="Встреча — главная"><svg viewbox="0 0 315 587" aria-hidden="true"><use href="#vmark"></use></svg><span>ВСТРЕЧА</span></a>
+  <button class="site-menu" type="button" aria-expanded="false" aria-controls="site-links" aria-label="Открыть меню"><svg viewbox="0 0 24 24" aria-hidden="true"><path class="menu-bars" d="M3 5h18M3 12h18M3 19h18"></path><path class="menu-close" d="m5 5 14 14M19 5 5 19"></path></svg></button>
+  <div class="site-links" id="site-links">
+    <span class="menu-context">Студенческий медиапроект МДА «Встреча»</span>
+    <a href="index.html">Главная</a>
+    <a href="sobytiya.html">События</a>
+    <a href="zhurnal.html">Журнал</a>
+    <a href="novosti.html">Новости</a>
+    <a href="o-proekte.html">О проекте</a>
+    <a href="uchastvovat.html" class="join">Участвовать</a>
+  </div>
+</nav>
+<nav class="breadcrumbs" aria-label="Путь к странице"><a href="index.html">Главная</a><span aria-hidden="true">/</span><span aria-current="page">Студенческий крестный поход</span></nav>
+
+<main id="main-content" tabindex="-1">
+  <header class="head">
+    <div class="eyebrow">Паломническая инициатива · Студенческий медиапроект МДА</div>
+    <h1>СТУДЕНЧЕСКИЙ<br>КРЕСТНЫЙ<br><em>ПОХОД</em></h1>
+    <p class="lead">Путь к святыне через молитву, дружбу, преодоление и живое общение. Многодневное пешее паломничество студентов светских и духовных вузов из Москвы в Троице-Сергиеву Лавру.</p>
+    <div class="facts">
+      <div class="fact"><b>70–80 км</b><span>пеший путь Москва — Лавра</span></div>
+      <div class="fact"><b>Около 3 дней</b><span>в дороге + пребывание в Лавре</span></div>
+      <div class="fact"><b>18–30 лет</b><span>студенты светских и духовных вузов</span></div>
+    </div>
+  </header>
+
+  <section class="pohod-story" aria-label="О походе">
+    <div class="pohod-story__text">
+      <h2>О ПОХОДЕ</h2>
+      <p>«Студенческий крестный поход» объединяет элементы православного паломничества, молодёжного туризма и межвузовского студенческого общения. Участники проходят путь от Москвы до обители преподобного Сергия Радонежского собственными ногами — по лесным тропам, через подмосковные храмы, святые источники и памятные места.</p>
+      <p>Важная часть похода — выход из привычного городского ритма и цифровой суеты. Без бесконечных уведомлений и информационного шума открывается пространство для внутренней собранности, совместной молитвы (включая знакомство с практикой Иисусовой молитвы), духовных бесед, вечерних привалов, палаточного быта и песен у костра.</p>
+      <p>Завершается дорога в Свято-Троицкой Сергиевой Лавре: участники размещаются в Доме паломника, молятся за Божественной литургией, поднимаются на колокольню, проходят с экскурсией по обители и встречаются со студентами Московской духовной академии.</p>
+    </div>
+    <figure class="pohod-feature">
+      <a href="assets/pohod/02.jpg" data-photo data-gallery="pohod-album" data-title="У Святых врат Троице-Сергиевой Лавры">
+        <img src="assets/pohod/02.jpg" alt="Участники Студенческого крестного похода у Святых врат Троице-Сергиевой Лавры" width="960" height="1280" fetchpriority="high" decoding="async">
+      </a>
+      <figcaption>Финиш у Святых врат Троице-Сергиевой Лавры</figcaption>
+    </figure>
+  </section>
+
+  <section class="pohod-strip" aria-label="Атмосфера дороги">
+    <figure>
+      <a href="assets/pohod/09.jpg" data-photo data-gallery="pohod-album" data-title="Старт из Москвы после молебна">
+        <img src="assets/pohod/09.jpg" alt="Участники похода и священники перед выходом из Москвы" width="1280" height="960" loading="lazy" decoding="async">
+      </a>
+      <figcaption>Старт из Москвы после молебна и духовной беседы</figcaption>
+    </figure>
+    <figure>
+      <a href="assets/pohod/13.jpg" data-photo data-gallery="pohod-album" data-title="Пеший путь по лесным тропам Подмосковья">
+        <img src="assets/pohod/13.jpg" alt="Студенты с рюкзаками и посохами идут по лесной тропе" width="1280" height="960" loading="lazy" decoding="async">
+      </a>
+      <figcaption>Лесные тропы Подмосковья: 70–80 км пешком</figcaption>
+    </figure>
+    <figure>
+      <a href="assets/pohod/03.jpg" data-photo data-gallery="pohod-album" data-title="Вечерний привал у костра с гитарой">
+        <img src="assets/pohod/03.jpg" alt="Вечерний привал студентов в лесу у костра с гитарой" width="1280" height="960" loading="lazy" decoding="async">
+      </a>
+      <figcaption>Вечерний привал, песни у костра и живое общение</figcaption>
+    </figure>
+  </section>
+
+  <section class="info-box" aria-label="Как устроен поход">
+    <h2>КАК УСТРОЕН ПОХОД</h2>
+    <div class="info-cards">
+      <div class="info-card">
+        <h3>Маршрут и приходы</h3>
+        <ul>
+          <li>Старт в Москве — с молебном и духовной беседой (в том числе в храме прп. Серафима Саровского в Раеве);</li>
+          <li>Ночлеги в палатках и при храмах по пути (Мамонтовка — храм «Нечаянная Радость», Нововоронино — храм Димитрия Донского и Евдокии Московской);</li>
+          <li>Финиш — Сергиев Посад, Троице-Сергиева Лавра и Московская духовная академия.</li>
+        </ul>
+      </div>
+      <div class="info-card">
+        <h3>Кто участвует</h3>
+        <p>Студенты вузов, колледжей и духовных школ от 18 до 30 лет — как с опытом походов, так и новички.</p>
+        <p>В походах уже участвовали студенты МГУ, НИУ ВШЭ, МФТИ, МПГУ, МГТУ «СТАНКИН», ПСТГУ, МДА и региональных учебных заведений.</p>
+      </div>
+      <div class="info-card">
+        <h3>Организаторы и партнёры</h3>
+        <ul>
+          <li>Христианские студенческие сообщества МГУ и НИУ ВШЭ;</li>
+          <li>Студенческий медиапроект МДА «Встреча»;</li>
+          <li>Православные приходы и духовенство на маршруте паломничества.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <div class="sec-head"><h2>ЧТО ДАЁТ ДОРОГА</h2></div>
+  <div class="row"><span class="num">01</span><span class="t">ПАЛОМНИЧЕСТВО</span><span class="m">пеший путь к обители преподобного Сергия</span></div>
+  <div class="row"><span class="num">02</span><span class="t">ЦИФРОВОЙ ДЕТОКС</span><span class="m">тишина, природа и выход из информационного шума</span></div>
+  <div class="row"><span class="num">03</span><span class="t">ДУХОВНАЯ ЖИЗНЬ</span><span class="m">совместная молитва, беседы и литургия в Лавре</span></div>
+  <div class="row"><span class="num">04</span><span class="t">СООБЩЕСТВО</span><span class="m">дружба студентов светских вузов и семинаристов МДА</span></div>
+
+  <section class="event-gallery" id="gallery" aria-label="Фотогалерея походов">
+    <div class="gallery-heading">
+      <h2>КАДРЫ ИЗ ПОХОДОВ</h2>
+      <a href="https://t.me/roadtolavra" target="_blank" rel="noopener">Больше фото в Telegram <svg class="icon-arrow" viewbox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 18 18 6M6 6h12v12"></path></svg></a>
+    </div>
+    <div class="album-grid">
+      <a href="assets/pohod/11.jpg" data-photo data-gallery="pohod-album" data-title="Под Царь-колоколом на колокольне Троице-Сергиевой Лавры"><img src="assets/pohod/11.jpg" alt="Участники похода под Царь-колоколом Лавры" width="1280" height="960" loading="lazy" decoding="async"></a>
+      <a href="assets/pohod/08.jpg" data-photo data-gallery="pohod-album" data-title="У храма на маршруте со стягом Спаса Нерукотворного"><img src="assets/pohod/08.jpg" alt="Участники похода у православного храма со стягом" width="1278" height="1030" loading="lazy" decoding="async"></a>
+      <a href="assets/pohod/05.jpg" data-photo data-gallery="pohod-album" data-title="В дороге с рюкзаками"><img src="assets/pohod/05.jpg" alt="Студенты с походными рюкзаками идут по аллее" width="960" height="1280" loading="lazy" decoding="async"></a>
+      <a href="assets/pohod/12.jpg" data-photo data-gallery="pohod-album" data-title="Остановка в Радонеже у памятника отроку Варфоломею"><img src="assets/pohod/12.jpg" alt="Участники похода у памятника преподобному Сергию в Радонеже" width="1280" height="956" loading="lazy" decoding="async"></a>
+      <a href="assets/pohod/10.jpg" data-photo data-gallery="pohod-album" data-title="Экскурсия на колокольне Троице-Сергиевой Лавры"><img src="assets/pohod/10.jpg" alt="Участники на колокольне Троице-Сергиевой Лавры" width="960" height="1280" loading="lazy" decoding="async"></a>
+      <a href="assets/pohod/01.jpg" data-photo data-gallery="pohod-album" data-title="Команда похода в дороге"><img src="assets/pohod/01.jpg" alt="Улыбающиеся студенты в электричке" width="1280" height="960" loading="lazy" decoding="async"></a>
+    </div>
+    <details class="more-photos">
+      <summary>Ещё фотографии (3)</summary>
+      <div class="album-grid">
+        <a href="assets/pohod/04.jpg" data-photo data-gallery="pohod-album" data-title="Студенческий крестный поход — кадр из дороги"><img src="assets/pohod/04.jpg" alt="Студенческий крестный поход — фото" width="960" height="1280" loading="lazy" decoding="async"></a>
+        <a href="assets/pohod/06.jpg" data-photo data-gallery="pohod-album" data-title="Студенческий крестный поход — кадр из дороги"><img src="assets/pohod/06.jpg" alt="Студенческий крестный поход — фото" width="960" height="1280" loading="lazy" decoding="async"></a>
+        <a href="assets/pohod/07.jpg" data-photo data-gallery="pohod-album" data-title="Студенческий крестный поход — кадр из дороги"><img src="assets/pohod/07.jpg" alt="Студенческий крестный поход — фото" width="960" height="1280" loading="lazy" decoding="async"></a>
+      </div>
+    </details>
+  </section>
+
+  <section class="next-nav" aria-label="Другие направления проекта">
+    <div class="next-nav-head">Смотрите также</div>
+    <div class="next-nav-grid">
+      <a class="next-nav-card" href="dvizhenie.html"><span>Сообщества</span><b>Христианское студенческое движение</b></a>
+      <a class="next-nav-card" href="forum.html"><span>Событие</span><b>Форум православных студентов «Встреча»</b></a>
+      <a class="next-nav-card" href="iniciativy.html#zayavka"><span>Участие</span><b>Студенческие инициативы и волонтёрство</b></a>
+    </div>
+  </section>
+
+  <section class="cta">
+    <h2>ПРИСОЕДИНИТЬСЯ К ПОХОДУ</h2>
+    <p>Анонсы ближайших маршрутов, сборы и новости публикуются в Telegram-канале проекта. По вопросам участия можно написать координатору Павлу.</p>
+    <div class="cta-actions">
+      <a href="https://t.me/roadtolavra" target="_blank" rel="noopener">Telegram-канал похода</a>
+      <a class="cta-ghost" href="https://t.me/AdmiralPavel" target="_blank" rel="noopener">Написать координатору (@AdmiralPavel)</a>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer"><div class="footer-grid"><div><a class="footer-brand" href="index.html">ВСТРЕЧА</a><p>Студенческий медиапроект Московской духовной академии. Сергиев Посад.</p><ul><li><a href="https://t.me/mda_vstrecha" target="_blank" rel="noopener">Telegram <svg class="icon-arrow" viewbox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 18 18 6M6 6h12v12"></path></svg></a></li><li><a href="https://vk.com/mda_vstrecha" target="_blank" rel="noopener">ВКонтакте <svg class="icon-arrow" viewbox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 18 18 6M6 6h12v12"></path></svg></a></li></ul></div><div><h2>Направления</h2><ul><li><a href="forum.html">Форум православных студентов «Встреча»</a></li><li><a href="festival.html">Фестиваль творчества православных студентов</a></li><li><a href="chteniya.html">Никоно-Радонежские чтения</a></li><li><a href="dvizhenie.html">Христианское студенческое движение</a></li><li><a href="iniciativy.html">Студенческие инициативы</a></li><li><a href="pohod.html">Студенческий крестный поход</a></li><li><a href="https://встречавлавре.рф/" target="_blank" rel="noopener">Встреча в Лавре <svg class="icon-arrow" viewbox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 18 18 6M6 6h12v12"></path></svg></a></li></ul></div><div><h2>Проект и журнал</h2><ul><li><a href="zhurnal.html">Журнал «Встреча»</a></li><li><a href="arhiv.html">Архив номеров · PDF</a></li><li><a href="o-zhurnale.html">О журнале</a></li><li><a href="novosti.html">Все новости</a></li><li><a href="o-proekte.html">О проекте</a></li><li><a href="uchastvovat.html">Как участвовать</a></li></ul></div></div><div class="footer-bottom"><span>© «Встреча», 2026 · Московская духовная академия</span><a href="https://azbyka.ru/otechnik/pravoslavnye-zhurnaly/zhurnal-vstrecha/" target="_blank" rel="noopener">Источник архивных номеров: «Азбука веры» <svg class="icon-arrow" viewbox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 18 18 6M6 6h12v12"></path></svg></a></div></footer>
+<script src="assets/news.js" defer></script>
+<script src="assets/site.js?v=20261210-4" defer></script>
+</body>
+</html>

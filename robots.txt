@@ -2,4 +2,5 @@ User-agent: *
 Allow: /
 Disallow: /v1/
 Disallow: /admin/
+Host: https://vstrecha.mpda.ru
 Sitemap: https://vstrecha.mpda.ru/sitemap.xml
