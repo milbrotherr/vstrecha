@@ -63,11 +63,12 @@
     .row .t{font-size:clamp(19px,5.6vw,40px)}
   }
 </style>
-<link rel="stylesheet" href="assets/news.css?v=20261210-4">
-<link rel="stylesheet" href="assets/site.css?v=20261210-4">
+<link rel="stylesheet" href="assets/news.css?v=20261210-5">
+<link rel="stylesheet" href="assets/site.css?v=20261210-5">
 <meta name="description" content="Студенческий крестный поход — многодневное пешее паломничество студентов из Москвы в Троице-Сергиеву Лавру: 70–80 км, молитва, цифровой детокс и живое общение.">
 <meta property="og:title" content="Студенческий крестный поход — Встреча">
 <meta property="og:description" content="Многодневное пешее паломничество студентов из Москвы в Троице-Сергиеву Лавру: 70–80 км, молитва, цифровой детокс и живое общение.">
+<meta property="og:image" content="https://vstrecha.mpda.ru/assets/pohod/11.jpg">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://vstrecha.mpda.ru/pohod.html">
 <meta property="og:locale" content="ru_RU">
@@ -113,13 +114,40 @@
     </div>
   </header>
 
-  <section class="about-ev">
-    <div>
+  <section class="pohod-story" aria-label="О походе">
+    <div class="pohod-story__text">
       <h2>О ПОХОДЕ</h2>
       <p>«Студенческий крестный поход» объединяет элементы православного паломничества, молодёжного туризма и межвузовского студенческого общения. Участники проходят путь от Москвы до обители преподобного Сергия Радонежского собственными ногами — по лесным тропам, через подмосковные храмы, святые источники и памятные места.</p>
       <p>Важная часть похода — выход из привычного городского ритма и цифровой суеты. Без бесконечных уведомлений и информационного шума открывается пространство для внутренней собранности, совместной молитвы (включая знакомство с практикой Иисусовой молитвы), духовных бесед, вечерних привалов, палаточного быта и песен у костра.</p>
       <p>Завершается дорога в Свято-Троицкой Сергиевой Лавре: участники размещаются в Доме паломника, молятся за Божественной литургией, поднимаются на колокольню, проходят с экскурсией по обители и встречаются со студентами Московской духовной академии.</p>
     </div>
+    <figure class="pohod-feature">
+      <a href="assets/pohod/02.jpg" data-photo data-gallery="pohod-album" data-title="У Святых врат Троице-Сергиевой Лавры">
+        <img src="assets/pohod/02.jpg" alt="Участники Студенческого крестного похода у Святых врат Троице-Сергиевой Лавры" width="960" height="1280" fetchpriority="high" decoding="async">
+      </a>
+      <figcaption>Финиш у Святых врат Троице-Сергиевой Лавры</figcaption>
+    </figure>
+  </section>
+
+  <section class="pohod-strip" aria-label="Атмосфера дороги">
+    <figure>
+      <a href="assets/pohod/09.jpg" data-photo data-gallery="pohod-album" data-title="Старт из Москвы после молебна">
+        <img src="assets/pohod/09.jpg" alt="Участники похода и священники перед выходом из Москвы" width="1280" height="960" loading="lazy" decoding="async">
+      </a>
+      <figcaption>Старт из Москвы после молебна и духовной беседы</figcaption>
+    </figure>
+    <figure>
+      <a href="assets/pohod/13.jpg" data-photo data-gallery="pohod-album" data-title="Пеший путь по лесным тропам Подмосковья">
+        <img src="assets/pohod/13.jpg" alt="Студенты с рюкзаками и посохами идут по лесной тропе" width="1280" height="960" loading="lazy" decoding="async">
+      </a>
+      <figcaption>Лесные тропы Подмосковья: 70–80 км пешком</figcaption>
+    </figure>
+    <figure>
+      <a href="assets/pohod/03.jpg" data-photo data-gallery="pohod-album" data-title="Вечерний привал у костра с гитарой">
+        <img src="assets/pohod/03.jpg" alt="Вечерний привал студентов в лесу у костра с гитарой" width="1280" height="960" loading="lazy" decoding="async">
+      </a>
+      <figcaption>Вечерний привал, песни у костра и живое общение</figcaption>
+    </figure>
   </section>
 
   <section class="info-box" aria-label="Как устроен поход">
@@ -154,6 +182,29 @@
   <div class="row"><span class="num">02</span><span class="t">ЦИФРОВОЙ ДЕТОКС</span><span class="m">тишина, природа и выход из информационного шума</span></div>
   <div class="row"><span class="num">03</span><span class="t">ДУХОВНАЯ ЖИЗНЬ</span><span class="m">совместная молитва, беседы и литургия в Лавре</span></div>
   <div class="row"><span class="num">04</span><span class="t">СООБЩЕСТВО</span><span class="m">дружба студентов светских вузов и семинаристов МДА</span></div>
+
+  <section class="event-gallery" id="gallery" aria-label="Фотогалерея походов">
+    <div class="gallery-heading">
+      <h2>КАДРЫ ИЗ ПОХОДОВ</h2>
+      <a href="https://t.me/roadtolavra" target="_blank" rel="noopener">Больше фото в Telegram <svg class="icon-arrow" viewbox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 18 18 6M6 6h12v12"></path></svg></a>
+    </div>
+    <div class="album-grid">
+      <a href="assets/pohod/11.jpg" data-photo data-gallery="pohod-album" data-title="Под Царь-колоколом на колокольне Троице-Сергиевой Лавры"><img src="assets/pohod/11.jpg" alt="Участники похода под Царь-колоколом Лавры" width="1280" height="960" loading="lazy" decoding="async"></a>
+      <a href="assets/pohod/08.jpg" data-photo data-gallery="pohod-album" data-title="У храма на маршруте со стягом Спаса Нерукотворного"><img src="assets/pohod/08.jpg" alt="Участники похода у православного храма со стягом" width="1278" height="1030" loading="lazy" decoding="async"></a>
+      <a href="assets/pohod/05.jpg" data-photo data-gallery="pohod-album" data-title="В дороге с рюкзаками"><img src="assets/pohod/05.jpg" alt="Студенты с походными рюкзаками идут по аллее" width="960" height="1280" loading="lazy" decoding="async"></a>
+      <a href="assets/pohod/12.jpg" data-photo data-gallery="pohod-album" data-title="Остановка в Радонеже у памятника отроку Варфоломею"><img src="assets/pohod/12.jpg" alt="Участники похода у памятника преподобному Сергию в Радонеже" width="1280" height="956" loading="lazy" decoding="async"></a>
+      <a href="assets/pohod/10.jpg" data-photo data-gallery="pohod-album" data-title="Экскурсия на колокольне Троице-Сергиевой Лавры"><img src="assets/pohod/10.jpg" alt="Участники на колокольне Троице-Сергиевой Лавры" width="960" height="1280" loading="lazy" decoding="async"></a>
+      <a href="assets/pohod/01.jpg" data-photo data-gallery="pohod-album" data-title="Команда похода в дороге"><img src="assets/pohod/01.jpg" alt="Улыбающиеся студенты в электричке" width="1280" height="960" loading="lazy" decoding="async"></a>
+    </div>
+    <details class="more-photos">
+      <summary>Ещё фотографии (3)</summary>
+      <div class="album-grid">
+        <a href="assets/pohod/04.jpg" data-photo data-gallery="pohod-album" data-title="Студенческий крестный поход — кадр из дороги"><img src="assets/pohod/04.jpg" alt="Студенческий крестный поход — фото" width="960" height="1280" loading="lazy" decoding="async"></a>
+        <a href="assets/pohod/06.jpg" data-photo data-gallery="pohod-album" data-title="Студенческий крестный поход — кадр из дороги"><img src="assets/pohod/06.jpg" alt="Студенческий крестный поход — фото" width="960" height="1280" loading="lazy" decoding="async"></a>
+        <a href="assets/pohod/07.jpg" data-photo data-gallery="pohod-album" data-title="Студенческий крестный поход — кадр из дороги"><img src="assets/pohod/07.jpg" alt="Студенческий крестный поход — фото" width="960" height="1280" loading="lazy" decoding="async"></a>
+      </div>
+    </details>
+  </section>
 
   <section class="next-nav" aria-label="Другие направления проекта">
     <div class="next-nav-head">Смотрите также</div>

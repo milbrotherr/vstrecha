@@ -381,6 +381,36 @@ body{color:var(--ink);background:var(--paper);text-rendering:optimizeLegibility}
 .video-caption{margin-top:14px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;font-size:14px;color:var(--ink-muted)}
 .video-caption a{color:var(--ink);border-bottom:1px solid var(--hairline-strong);padding-bottom:2px;transition:border-color .2s,color .2s}
 .video-caption a:hover{color:var(--red);border-color:var(--red)}
+
+/* Фотоблоки на странице «Студенческий крестный поход» */
+.pohod-story{
+  display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(28px,4vw,64px);
+  align-items:center;padding:56px 40px;border-bottom:1px solid var(--hairline);
+}
+.pohod-story__text{max-width:64ch}
+.pohod-story__text h2{font-family:Anticva,serif;font-weight:400;font-size:clamp(30px,4.2vw,54px);line-height:1;margin-bottom:24px}
+.pohod-story__text p{font-size:18px;line-height:1.7;color:var(--ink)}
+.pohod-story__text p+p{margin-top:16px}
+.pohod-feature{margin:0}
+.pohod-feature a{display:block;border-radius:var(--radius-md);overflow:hidden;border:1px solid var(--hairline);background:var(--ink);box-shadow:0 18px 46px rgba(23,19,14,.1)}
+.pohod-feature img{width:100%;aspect-ratio:4/5;object-fit:cover;display:block;transition:transform .5s var(--ease)}
+.pohod-feature a:hover img{transform:scale(1.03)}
+.pohod-feature figcaption{margin-top:10px;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-muted)}
+
+.pohod-strip{
+  padding:48px 40px;border-bottom:1px solid var(--hairline);
+  display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;
+}
+.pohod-strip figure{margin:0}
+.pohod-strip a{display:block;border-radius:var(--radius-md);overflow:hidden;border:1px solid var(--hairline);background:var(--ink)}
+.pohod-strip img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block;transition:transform .5s var(--ease)}
+.pohod-strip a:hover img{transform:scale(1.04)}
+.pohod-strip figcaption{margin-top:10px;font-size:13px;color:var(--ink-muted);line-height:1.45}
+
+@media(max-width:900px){
+  .pohod-story{grid-template-columns:1fr;padding:40px 20px}
+  .pohod-strip{grid-template-columns:1fr;padding:36px 20px;gap:18px}
+}
 .about a,.cta a{transition:transform .25s var(--ease),opacity .25s var(--ease)}
 .about a:hover,.cta a:hover{transform:translateY(-1px);opacity:.92}
 
