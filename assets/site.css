@@ -102,3 +102,21 @@ html{scroll-padding-top:24px}body{font-synthesis:none}button,input,select{font:i
   .role-card:nth-last-child(-n+2){border-bottom:2px solid var(--ink)}
   .role-card:last-child{border-bottom:none}
 }
+
+/* ---------- перелинковка событий и сетка 2x2 ---------- */
+.hub-grid--2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.next-nav{padding:52px 40px;border-top:2px solid var(--ink);background:var(--paper)}
+.next-nav-head{font-size:13px;letter-spacing:.18em;text-transform:uppercase;opacity:.65;margin-bottom:20px}
+.next-nav-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.next-nav-card{border:2px solid var(--ink);padding:22px 24px;display:flex;flex-direction:column;gap:8px;transition:background .2s,color .2s}
+.next-nav-card span{font-size:12px;letter-spacing:.14em;text-transform:uppercase;opacity:.65}
+.next-nav-card b{font-family:Anticva,serif;font-weight:400;font-size:22px;line-height:1.15}
+.next-nav-card:hover{background:var(--ink);color:var(--paper)}
+.next-nav-card:hover span{opacity:.85}
+.cta-actions{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:30px}
+.cta-actions a{margin-top:0!important}
+.cta-actions a.cta-ghost{background:transparent!important;border:2px solid var(--paper);color:var(--paper)}
+@media(max-width:900px){
+  .hub-grid--2,.next-nav-grid{grid-template-columns:1fr}
+  .next-nav{padding:36px 20px}
+}

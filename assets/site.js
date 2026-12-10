@@ -68,8 +68,6 @@
       } catch (_) { output.textContent = 'Скопируйте адрес из строки браузера'; }
     });
   });
-  const oldArticles = {a1:'statya-ne-ubiy.html',a2:'statya-vygoranie.html',a3:'statya-chudesa.html'};
-  if (location.pathname.endsWith('/zhurnal.html') && oldArticles[location.hash.slice(1)]) location.replace(oldArticles[location.hash.slice(1)]);
 })();
 // Регистрация скрывается после указанной в админке даты (data-until="ГГГГ-ММ-ДД")
 (() => {
