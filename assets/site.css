@@ -1,6 +1,6 @@
 /* Общие элементы проекта. Меню и контент работают без JavaScript. */
 @font-face{font-family:Anticva;src:url('../font/Anticva-Regular.otf') format('opentype');font-weight:400;font-display:swap}
-:root{--paper:#F5F1E8;--ink:#17130E;--red:#F23B13;--green:#05A56A;--blue:#0561D9;--burgundy:#8C034E;--gold:#A66E1B;--teal:#0E6F73;--line:#CFC6B5}
+:root{--paper:#F5F1E8;--ink:#17130E;--red:#F23B13;--green:#05A56A;--blue:#0561D9;--burgundy:#8C034E;--gold:#A66E1B;--teal:#0E6F73;--forest:#2D6A4F;--line:#CFC6B5}
 html{scroll-padding-top:24px}body{font-synthesis:none}button,input,select{font:inherit}button,a{-webkit-tap-highlight-color:transparent}button{cursor:pointer}img{max-width:100%}[hidden]{display:none!important}a,button,summary{touch-action:manipulation}a:focus-visible,button:focus-visible,summary:focus-visible,select:focus-visible{outline:3px solid var(--blue);outline-offset:4px}
 .icon-arrow{display:inline-block;width:1em;height:1em;flex-shrink:0;vertical-align:-.12em;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
 .skip-link{position:fixed;top:10px;left:12px;z-index:1100;padding:12px 20px;background:var(--ink);color:var(--paper);transform:translateY(-160%)}.skip-link:focus{transform:none}
@@ -256,7 +256,10 @@ body{color:var(--ink);background:var(--paper);text-rendering:optimizeLegibility}
 .dir--burg{--dot:var(--burgundy)}
 .dir--gold{--dot:var(--gold)}
 .dir--ink{--dot:var(--ink)}
+.dir--forest{--dot:var(--forest)}
 .dir--teal{--dot:var(--teal)}
+.dir--forest:hover{background:var(--forest);color:var(--paper)}
+@media(hover:none){.dir--forest:before{background:var(--forest)}.dir--forest:hover{background:transparent;color:var(--ink)}}
 .dir .t{font-size:clamp(22px,2.7vw,40px)!important;letter-spacing:-.01em}
 .dir .m{font-size:13px!important;letter-spacing:.08em!important;text-transform:none!important;color:var(--ink-muted);opacity:1!important}
 .dir .arr{font-size:28px!important;opacity:.55;transition:transform .28s var(--ease),opacity .28s var(--ease)!important}
@@ -366,6 +369,18 @@ body{color:var(--ink);background:var(--paper);text-rendering:optimizeLegibility}
   background:var(--ink)!important;color:var(--paper)!important;
   padding:clamp(56px,8vh,92px) 40px!important;
 }
+
+/* Встроенный плеер VK Видео (О проекте) */
+.video-embed{
+  position:relative;width:100%;aspect-ratio:16/9;
+  border-radius:var(--radius-md);overflow:hidden;
+  border:1px solid var(--hairline);background:var(--ink);
+  box-shadow:0 18px 48px rgba(23,19,14,.1);
+}
+.video-embed iframe{position:absolute;inset:0;width:100%;height:100%;border:0;display:block}
+.video-caption{margin-top:14px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;font-size:14px;color:var(--ink-muted)}
+.video-caption a{color:var(--ink);border-bottom:1px solid var(--hairline-strong);padding-bottom:2px;transition:border-color .2s,color .2s}
+.video-caption a:hover{color:var(--red);border-color:var(--red)}
 .about a,.cta a{transition:transform .25s var(--ease),opacity .25s var(--ease)}
 .about a:hover,.cta a:hover{transform:translateY(-1px);opacity:.92}
 
